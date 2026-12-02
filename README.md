@@ -48,7 +48,7 @@
 <img src=https://64.media.tumblr.com/29c2300112f418abf48aed3eecfbca67/28464d141a2152c3-0d/s1280x1920/29012ceab8b0f29fe33ca5f1639397cabca0ed23.gifv>
 
 <h5 align="center">
-<img src=https://i.pinimg.com/originals/77/d4/e5/77d4e5d40fdaeb321eadd5cb855cb685.gif>
+<img src=https://media1.tenor.com/m/euHWHHyAYacAAAAC/cyberpunk-cyberpunk-anime.gif>
         <h4 align="center"> 
 <img src=https://64.media.tumblr.com/a9bab0e3522d9e4b00d6cb3799f83d7f/28464d141a2152c3-8e/s1280x1920/33dc7163496f74ceca73ecca6e0d88fa16bedef4.gifv>
    <h2 align="center"> ⋆｡°✩Strict DNI ⋆｡°✩
