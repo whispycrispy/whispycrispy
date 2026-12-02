@@ -29,7 +29,7 @@
  <img src=https://64.media.tumblr.com/29c2300112f418abf48aed3eecfbca67/28464d141a2152c3-0d/s1280x1920/29012ceab8b0f29fe33ca5f1639397cabca0ed23.gifv>
 
 <p align="center">
-  <img src=https://i.pinimg.com/originals/77/d4/e5/77d4e5d40fdaeb321eadd5cb855cb685.gif>
+  <img src=https://64.media.tumblr.com/a568ff19c67d704226c3c5dc7c4e63c6/c5d33f0e86e1e02f-7e/s500x750/aff96df8ac9efb0261cb5a597d6cb34cc0eedd76.png>
 <img src=https://64.media.tumblr.com/29c2300112f418abf48aed3eecfbca67/28464d141a2152c3-0d/s1280x1920/29012ceab8b0f29fe33ca5f1639397cabca0ed23.gifv>
  <h2 align="center">⋆｡°✩Interactions⋆｡°✩
 
@@ -48,7 +48,7 @@
 <img src=https://64.media.tumblr.com/29c2300112f418abf48aed3eecfbca67/28464d141a2152c3-0d/s1280x1920/29012ceab8b0f29fe33ca5f1639397cabca0ed23.gifv>
 
 <h5 align="center">
-<img src=https://i.pinimg.com/originals/e5/4a/fa/e54afabd75adb33464e85f2687b43f87.gif>
+<img src=https://i.pinimg.com/originals/77/d4/e5/77d4e5d40fdaeb321eadd5cb855cb685.gif>
         <h4 align="center"> 
 <img src=https://64.media.tumblr.com/a9bab0e3522d9e4b00d6cb3799f83d7f/28464d141a2152c3-8e/s1280x1920/33dc7163496f74ceca73ecca6e0d88fa16bedef4.gifv>
    <h2 align="center"> ⋆｡°✩Strict DNI ⋆｡°✩
@@ -82,7 +82,7 @@
   <img src=https://64.media.tumblr.com/5fe644f9133e41d5219afe65c2b47f5c/f3161ed0274636e9-19/s1280x1920/f3eeb9ab51d1dd74b4ed5175c59a1132c90b0cd7.gifv>
    
  <h3 align="center">
-<img src=https://64.media.tumblr.com/a568ff19c67d704226c3c5dc7c4e63c6/c5d33f0e86e1e02f-7e/s500x750/aff96df8ac9efb0261cb5a597d6cb34cc0eedd76.png>>
+<img src=https://i.pinimg.com/originals/77/d4/e5/77d4e5d40fdaeb321eadd5cb855cb685.gif>
    
 <img src=https://64.media.tumblr.com/4ca1b862e3317b01f982f805ff545323/f3161ed0274636e9-9f/s1280x1920/1590c7aca2d417ac5783122e2f8910d9e7962767.gifv>
 
