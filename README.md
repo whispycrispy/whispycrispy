@@ -82,7 +82,7 @@
   <img src=https://64.media.tumblr.com/5fe644f9133e41d5219afe65c2b47f5c/f3161ed0274636e9-19/s1280x1920/f3eeb9ab51d1dd74b4ed5175c59a1132c90b0cd7.gifv>
    
  <h3 align="center">
-  <img src=https://i.pinimg.com/originals/74/a2/c1/74a2c131ffced1b40dc37e433e5cb764.gif>
+<img src=https://64.media.tumblr.com/a568ff19c67d704226c3c5dc7c4e63c6/c5d33f0e86e1e02f-7e/s500x750/aff96df8ac9efb0261cb5a597d6cb34cc0eedd76.png>>
    
 <img src=https://64.media.tumblr.com/4ca1b862e3317b01f982f805ff545323/f3161ed0274636e9-9f/s1280x1920/1590c7aca2d417ac5783122e2f8910d9e7962767.gifv>
 
